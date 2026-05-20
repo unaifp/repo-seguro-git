@@ -1,1 +1,1 @@
-# repo-seguro-git
+# repo-seguro-gitimplementando parches de seguridad locales
